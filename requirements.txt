@@ -1,0 +1,33 @@
+# AI Presentation Assistant — Requirements
+# Python >= 3.9 required
+
+# ── Core ML (Heartbeat Model) ──
+pandas>=1.5.0
+numpy>=1.23.0
+scikit-learn>=1.2.0
+matplotlib>=3.6.0
+seaborn>=0.12.0
+
+# ── PowerPoint ──
+python-pptx>=0.6.21
+
+# ── AI Quiz Generation (Claude API) ──
+anthropic>=0.34.0
+
+# ── UI ──
+# tkinter is built into Python standard library — no install needed
+
+# ── Utilities ──
+pathlib2>=2.3.7  # Backport for older Pythons (3.9+ has it built-in)
+
+# ── Optional: Windows COM automation for pywin32 PPT control ──
+# Uncomment if on Windows:
+# pywin32>=306
+
+# ── Optional: Deep Learning (if extending with TF/PyTorch) ──
+# tensorflow>=2.13.0
+# torch>=2.0.0
+# transformers>=4.35.0
+
+# ── Optional: OpenCV (for gesture-based stop signal) ──
+# opencv-python>=4.8.0
